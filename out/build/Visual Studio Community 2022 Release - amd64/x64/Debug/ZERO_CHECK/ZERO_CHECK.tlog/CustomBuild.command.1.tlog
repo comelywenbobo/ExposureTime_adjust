@@ -1,0 +1,10 @@
+^D:\GIT\EXPOSURETIME\OUT\BUILD\VISUAL STUDIO COMMUNITY 2022 RELEASE - AMD64\CMAKEFILES\7596D79CB9C056E3EC45CF63CE837B4D\GENERATE.STAMP.RULE
+setlocal
+D:\Cmake\bin\cmake.exe -SD:/GIT/ExposureTime "-BD:/GIT/ExposureTime/out/build/Visual Studio Community 2022 Release - amd64" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "D:/GIT/ExposureTime/out/build/Visual Studio Community 2022 Release - amd64/ExposureTime_adjust.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
